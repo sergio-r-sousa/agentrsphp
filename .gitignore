@@ -1,0 +1,177 @@
+# Arquivos de dependências do Composer
+/vendor/
+composer.lock
+composer.phar
+
+# Arquivos de configuração de ambiente
+.env
+.env.local
+.env.*.local
+.env.backup
+.env.production
+/.opencode/
+
+# Arquivos de cache e logs
+/storage/*.log
+/storage/logs/*.log
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/framework/testing/*
+/bootstrap/cache/*.php
+*.log
+*.cache
+
+# Arquivos temporários do PHP
+*.swo
+*.swp
+*.swm
+*.swn
+*.swk
+*.bak
+*.tmp
+*~
+
+# IDE e editores de texto
+/.vscode/
+/.idea/
+/.project
+/.settings/
+/.buildpath
+*.sublime-*
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+*.dll
+
+# Arquivos de pacotes e builds
+/node_modules/
+/npm-debug.log
+/yarn-error.log
+/package-lock.json
+/yarn.lock
+/webpack.mix.js
+/public/css/
+/public/js/
+/public/mix-manifest.json
+
+# Arquivos de teste e cobertura
+/phpunit.xml
+/phpunit.xml.dist
+.phpunit.result.cache
+/phpunit.cache/
+/coverage/
+/coverage.xml
+/.phpbench/
+/test/reports/
+/tests/_output/
+/tests/_support/_generated/
+
+# Arquivos de segurança e certificados
+*.pem
+*.crt
+*.key
+*.cert
+*.p12
+*.pfx
+
+# Arquivos de backup de banco de dados
+*.sql
+*.sql.gz
+*.sql.zip
+*.db
+*.sqlite
+*.sqlite3
+
+# Arquivos específicos de frameworks
+# Laravel
+/storage/app/public/*
+/public/storage
+/.env.*.php
+
+# Symfony
+/.symfony/
+/.php-version
+/var/
+
+# CodeIgniter
+/writable/
+
+# CakePHP
+/tmp/
+/logs/
+
+# Yii
+/runtime/
+/web/assets/
+
+# Zend / Laminas
+/data/cache/
+/data/logs/
+
+# Phalcon
+/cache/
+
+# WordPress
+/wp-config.php
+/wp-content/uploads/
+/wp-content/upgrade/
+/wp-content/backup-db/
+/wp-content/backups/
+/wp-content/cache/
+/wp-content/wflogs/
+/.htaccess
+/.htpasswd
+
+# Arquivos de deploy e CI/CD
+/.github/
+/.gitlab/
+/.travis.yml
+/.circleci/
+/deploy.php
+/capistrano/
+/envoyer.php
+/forge.sh
+
+# Arquivos de documentação gerada
+/docs/_build/
+/docs/api/
+/apidoc/
+
+# Arquivos de análise de código
+/phpcs.xml
+/phpstan.neon
+/psalm.xml
+/psalm-report.json
+/.php_cs.cache
+/.phpcs-cache
+
+# Arquivos de empacotamento
+*.phar
+*.tar
+*.tar.gz
+*.zip
+*.rar
+
+# Arquivos específicos de serviços de nuvem
+/.platform/
+/.elasticbeanstalk/
+/.serverless/
+
+# Arquivos de debug
+/xdebug.log
+/xdebug.profiler
+/error_log
+/php_errors.log
+
+# Arquivos de migração gerados
+/database/migrations/*.backup
+/*_migration.php.bak
